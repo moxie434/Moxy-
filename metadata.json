@@ -1,0 +1,6 @@
+{
+  "name": "OmniSec Hub",
+  "description": "Secure social ecosystem with encrypted chatting, video calls, networking groups, digital creator marketplace, and cryptographic security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
